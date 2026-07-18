@@ -1,0 +1,16 @@
+﻿id_ingrediente,nome,unidade_medida,custo_unitario
+1,Peito de frango,g,0.022
+2,Batata doce,g,0.008
+3,Salmão,g,0.065
+4,Brócolis,g,0.012
+5,Arroz integral,g,0.007
+6,Carne moída,g,0.038
+7,Abóbora,g,0.005
+8,Clara de ovo,ml,0.01
+9,Espinafre,g,0.015
+10,Mandioca,g,0.006
+11,Tilápia,g,0.04
+12,Grão-de-bico,g,0.014
+13,Filé mignon,g,0.075
+14,Couve-flor,g,0.011
+15,Azeite de oliva,ml,0.045

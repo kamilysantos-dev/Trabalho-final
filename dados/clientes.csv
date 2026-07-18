@@ -1,0 +1,21 @@
+﻿id_cliente,nome,cpf,email,telefone,objetivo
+1,Ana Souza,754.214.125-45,ana.souza@email.com,(31) 95012-4657,Emagrecimento
+2,Bruno Lima,854.204.792-79,bruno.lima@email.com,(31) 92424-7912,Emagrecimento
+3,Carla Mendes,130.195.323-39,carla.mendes@email.com,(31) 99279-1434,Manutenção
+4,Diego Rocha,303.833.765-99,diego.rocha@email.com,(31) 99928-7873,Emagrecimento
+5,Eduarda Alves,559.703.384-10,eduarda.alves@email.com,(31) 93615-7924,Hipertrofia
+6,Felipe Castro,384.259.320-53,felipe.castro@email.com,(31) 92674-2519,Hipertrofia
+7,Gabriela Nunes,199.467.967-54,gabriela.nunes@email.com,(31) 95333-1711,Manutenção
+8,Henrique Dias,570.649.227-58,henrique.dias@email.com,(31) 92291-5803,Manutenção
+9,Isabela Costa,733.982.470-83,isabela.costa@email.com,(31) 94150-2139,Emagrecimento
+10,João Pereira,777.333.891-47,joão.pereira@email.com,(31) 92307-4814,Emagrecimento
+11,Karina Melo,489.384.564-91,karina.melo@email.com,(31) 96977-3664,Hipertrofia
+12,Lucas Ferreira,463.314.786-44,lucas.ferreira@email.com,(31) 92169-3803,Manutenção
+13,Mariana Silva,846.350.267-69,mariana.silva@email.com,(31) 97216-5422,Manutenção
+14,Nicolas Barros,804.670.324-97,nicolas.barros@email.com,(31) 96313-1916,Emagrecimento
+15,Olivia Ramos,941.132.924-50,olivia.ramos@email.com,(31) 97572-5386,Emagrecimento
+16,Paulo Cardoso,316.680.997-50,paulo.cardoso@email.com,(31) 94483-9179,Hipertrofia
+17,Quéren Pires,758.569.246-43,quéren.pires@email.com,(31) 93287-5040,Manutenção
+18,Rafael Gomes,674.651.369-84,rafael.gomes@email.com,(31) 98019-7543,Hipertrofia
+19,Sofia Martins,324.241.621-73,sofia.martins@email.com,(31) 92489-1771,Emagrecimento
+20,Thiago Azevedo,256.742.263-97,thiago.azevedo@email.com,(31) 97916-2040,Hipertrofia

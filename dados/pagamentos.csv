@@ -1,0 +1,61 @@
+﻿id_pagamento,id_pedido,forma_pagamento,valor,status_pagamento
+1,1,cartão de débito,164.5,recusado
+2,2,cartão de crédito,326.6,aprovado
+3,3,boleto,104.7,recusado
+4,4,pix,129.5,aprovado
+5,5,cartão de débito,180.3,recusado
+6,6,boleto,171.3,recusado
+7,7,cartão de crédito,174.5,aprovado
+8,8,cartão de crédito,123.6,aprovado
+9,9,boleto,165.4,recusado
+10,10,pix,220.1,aprovado
+11,11,pix,258.5,aprovado
+12,12,pix,293.9,aprovado
+13,13,pix,304.5,aprovado
+14,14,pix,68.7,recusado
+15,15,pix,69.8,pendente
+16,16,cartão de crédito,172.3,aprovado
+17,17,cartão de débito,339.8,aprovado
+18,18,cartão de débito,239.9,aprovado
+19,19,boleto,262,aprovado
+20,20,cartão de crédito,74.7,aprovado
+21,21,cartão de crédito,305.9,recusado
+22,22,cartão de crédito,45.8,aprovado
+23,23,pix,157.8,recusado
+24,24,cartão de crédito,213.9,aprovado
+25,25,cartão de débito,103.6,aprovado
+26,26,pix,307.7,aprovado
+27,27,boleto,342.9,aprovado
+28,28,boleto,282.8,aprovado
+29,29,cartão de débito,159.4,recusado
+30,30,cartão de crédito,306.8,aprovado
+31,31,cartão de crédito,178.3,aprovado
+32,32,boleto,95.6,pendente
+33,33,cartão de crédito,55.8,aprovado
+34,34,boleto,451.6,aprovado
+35,35,cartão de débito,187.2,aprovado
+36,36,cartão de crédito,53,recusado
+37,37,pix,272.9,aprovado
+38,38,boleto,259.1,aprovado
+39,39,boleto,252,pendente
+40,40,boleto,329.6,aprovado
+41,41,pix,253.9,aprovado
+42,42,cartão de crédito,130.1,aprovado
+43,43,pix,79.5,aprovado
+44,44,pix,110.6,pendente
+45,45,boleto,208.2,aprovado
+46,46,cartão de crédito,241.4,recusado
+47,47,cartão de crédito,71.7,aprovado
+48,48,cartão de crédito,239.2,aprovado
+49,49,boleto,292.7,aprovado
+50,50,pix,180.2,recusado
+51,51,cartão de débito,219,aprovado
+52,52,cartão de débito,149.3,aprovado
+53,53,pix,342.7,aprovado
+54,54,boleto,335.5,pendente
+55,55,pix,458.3,recusado
+56,56,cartão de crédito,224.2,aprovado
+57,57,cartão de débito,77.7,aprovado
+58,58,cartão de crédito,205.3,aprovado
+59,59,boleto,186.2,aprovado
+60,60,cartão de débito,34.9,aprovado
